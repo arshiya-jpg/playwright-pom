@@ -6,7 +6,7 @@ test.beforeEach(async ({ loginPage }) => {
 
 test('valid user can log in', async ({ loginPage, inventoryPage }) => {
   await loginPage.login('standard_user', 'secret_sauce');
-  await expect(inventoryPage.title).toHaveText('Wrong');
+  await expect(inventoryPage.title).toHaveText('Products');
 });
 
 test('locked user sees an error', async ({ loginPage }) => {
